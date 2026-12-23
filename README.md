@@ -87,3 +87,11 @@ This classifier was developed as part of an undergraduate thesis and has not und
 
 ## Suggested citation
 Ramírez Déniz, H. (2026). *DistilBERT-GreyAttention* (v1.0.0) [Model and inference code]. GitHub. https://github.com/hugoramirezdeniz-ux/DistilBERT-GreyAttention/releases/tag/v1.0.0
+
+## License
+
+Copyright © 2026 Hugo Ramírez Déniz.
+
+The inference code and fine-tuned model weights distributed with [v1.0.0](https://github.com/hugoramirezdeniz-ux/DistilBERT-GreyAttention/releases/tag/v1.0.0) are licensed under the [Apache License 2.0](LICENSE).
+
+Hugo Ramírez Déniz fine-tuned [DistilBERT base uncased](https://huggingface.co/distilbert/distilbert-base-uncased) for binary classification of electoral manifesto quasi-sentences. The original model and tokenizer are available under Apache 2.0. Please include a copy of the license when redistributing the model.
